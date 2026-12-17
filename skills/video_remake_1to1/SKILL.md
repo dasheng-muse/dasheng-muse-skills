@@ -195,3 +195,19 @@ Sources: Character Anchor Skill (github.com/hechucaixuanzhi/character-anchor-ski
 - **Golden reference gallery per recurring character**: keep four approved references — front closeup, left closeup, right closeup, full-body face-visible — as the character's asset library （道源祖师/小猕猴/大圣）. Cite the relevant reference by name in every segment prompt. If the set is incomplete, warn about drift risk before generating.
 - **Drift is gradual**: face change accumulates a little per shot and is invisible until assembly. Continuity check therefore compares each new segment against the golden references (not only against the previous segment): face shape, age presentation, signature marks, costume, props. Any mismatch = rework that segment only.
 - **Candidates quarantine**: outputs that fail the continuity check go to a candidates folder, never mixed into approved deliverables.
+
+## Merged additions (2026-12-17, from viral_video_remake + fixed_character_segmented_video, archived)
+
+From viral_video_remake (unique rules not already above):
+- Loop/GIF work: note loop length and framing up front; cut the shortest clean loop (usually 1-3s) where end meets start without a jump; speed up only if motion still reads slow; deliver GIF + source video naming loop length, dimensions, file size.
+- Discriminators in concrete terms: scale against a person, speed/force translated from user phrases (e.g. "ten times faster" → rapid alternating punches with motion blur), gait/body mechanics; repeat exclusions as negative constraints.
+- Safer version only as a second option beside the peak-keeping version, with one brief real-life warning when the peak is dangerous to copy.
+- Caption options: offer a few short ones in user's language, name pick as suggestion only, never pick for user later.
+
+From fixed_character_segmented_video (unique rules not already above):
+- Segment plan first: confirm total length/format, split into 10s segments (max 6 per delivery), one plan listing scene/action beats/expression/camera per segment; copy locked character description word-for-word into every segment prompt with same negatives.
+- Continue later segments from previous segment's final frame/snapshot with short continuation prompt; never regenerate from reference portrait alone (reads as splice). Same aspect/resolution across segments.
+- Failed segment: internal/500 error = transient service failure, not prompt problem; check task status first, do not re-run identical call immediately, report done/failed/not-started, retry fresh after pause or user ask.
+- Stitch: normalise audio (sample rate/channels) across mixed sources, full re-encode not stream-copy; verify joins, full duration incl. near-end frame, measure finished file with ffprobe and report measured length, never planned total.
+- Dialogue check is a listening pass: script words, language/accent, voice energy, lip movement at line start/end; voice over mismatched mouth movement is unverified — regenerate speaking segment, move line to narration, or label draft. State plainly what could not be seen/heard.
+- Redo single segment from previous snapshot on user change; keep others unchanged.
