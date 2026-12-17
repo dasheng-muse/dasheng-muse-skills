@@ -38,3 +38,9 @@ AI味 is not bad writing; it is the model's safe-average habit: complete, balanc
 - No deliberate typos/grammar errors to seem human.
 - Keep necessary precision for technical/legal topics.
 - Standing Aiden rules still apply: AI track, viewpoint first, never 蓝V变现， credit sources, he posts himself.
+
+## 自进化增量（借鉴 Zichao @fzc8848848 六件套帖，2026-12-15）
+- 踩坑即记：用户每次纠正，当场写进对应技能/记忆，不靠下次想起来
+- 交付前强制自检：文案过四维、视频验尾帧、链接验可达
+- 记忆去重：新旧说法打架时以最新纠正为准，旧条目标过期不留双份
+- 跑通即蒸馏：流程跑通两次以上就沉淀成技能，不重复发明
