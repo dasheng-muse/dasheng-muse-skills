@@ -211,3 +211,24 @@ From fixed_character_segmented_video (unique rules not already above):
 - Stitch: normalise audio (sample rate/channels) across mixed sources, full re-encode not stream-copy; verify joins, full duration incl. near-end frame, measure finished file with ffprobe and report measured length, never planned total.
 - Dialogue check is a listening pass: script words, language/accent, voice energy, lip movement at line start/end; voice over mismatched mouth movement is unverified — regenerate speaking segment, move line to narration, or label draft. State plainly what could not be seen/heard.
 - Redo single segment from previous snapshot on user change; keep others unchanged.
+
+
+## Borrowed additions (reviewed 2026-12-18, user-approved 增量)
+
+Sources, read-only, not installed: JuneYaooo/rea-video (Apache-2.0) via 小洛 @lwssfxhj post 2026-12-18, and hiwise/qm-muse-skill ai-video-replica (MIT). Methods paraphrased in own words.
+
+From rea-video:
+- Per-shot provenance + route: label every shot filmed/AI/avatar/3D/code/screen recording, route to cheapest faithful remake path instead of forcing every shot through video model.
+- Evidence hierarchy: hard measurements outrank looks-like-AI; recompressed downloads drop confidence, say so.
+- Three-track audio + text inventory: voice/music/effects, captions and stickers as remake inputs, list user-supplied material up front.
+- Layered breakdown package: timeline on top, detail underneath, facts separate from inference.
+
+From ai-video-replica:
+- Lock delivery spec before generating; one-time authorization covers that task only.
+- Per-line voice measurement before dubbing.
+- Verbatim prompt archive before generating; serve archive later, never memory reconstruction.
+- Target vs measured, generator cap: stop regenerating identical off-target values.
+- Stable-window record, continuity table for props/actions/light.
+- Seed-frame scale trap: wide first shot needs separate wide seed.
+- Completion state + three-frame acceptance; audio timing within 0.10s by energy envelope.
+- Platform-proof delivery: simulate compression, separate silent-AAC upload version from master.
